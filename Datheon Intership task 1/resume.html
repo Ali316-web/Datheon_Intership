@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Résumé — Alex Morgan, Full-Stack Developer</title>
+  <meta name="description" content="One-page résumé of Alex Morgan, a full-stack developer. Print-ready and easy to save as PDF.">
+  <meta name="theme-color" content="#e9e5da">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <style>
+    :root {
+      --ink: #17231f;
+      --muted: #586962;
+      --line: #d9dfdb;
+      --accent: #0d6e57;
+      --accent-soft: #eef5f1;
+      --paper: #ffffff;
+      --page-bg: #e9e5da;
+      --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --font-display: "Space Grotesk", "Inter", system-ui, "Segoe UI", sans-serif;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    * {
+      margin: 0;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      min-height: 100vh;
+      padding-bottom: 3rem;
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      line-height: 1.55;
+      color: var(--ink);
+      background: var(--page-bg);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: var(--accent);
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    ul {
+      padding-left: 1.1rem;
+    }
+
+    /* Screen-only toolbar */
+    .resume-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      width: min(100% - 2rem, 820px);
+      margin-inline: auto;
+      padding: 1.15rem 0;
+    }
+
+    .toolbar-link,
+    .toolbar-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.62rem 1rem;
+      border-radius: 999px;
+      font-family: var(--font-body);
+      font-size: 0.84rem;
+      font-weight: 600;
+      line-height: 1;
+      white-space: nowrap;
+      cursor: pointer;
+      transition:
+        transform 0.2s ease,
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease;
+    }
+
+    .toolbar-link {
+      border: 1px solid rgba(23, 35, 31, 0.18);
+      background: rgba(255, 255, 255, 0.55);
+      color: var(--ink);
+    }
+
+    .toolbar-link:hover {
+      background: #ffffff;
+    }
+
+    .toolbar-action {
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 12px 24px -16px rgba(13, 110, 87, 0.8);
+    }
+
+    .toolbar-action:hover {
+      background: #0a5b48;
+      transform: translateY(-1px);
+    }
+
+    .toolbar-link svg,
+    .toolbar-action svg {
+      width: 15px;
+      height: 15px;
+      flex: none;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .toolbar-hint {
+      width: 100%;
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    /* Paper */
+    .resume-paper {
+      width: min(100% - 2rem, 820px);
+      margin-inline: auto;
+      padding: clamp(1.5rem, 5.2vw, 3rem);
+      border-radius: 8px;
+      background: var(--paper);
+      box-shadow:
+        0 2px 4px rgba(23, 35, 31, 0.06),
+        0 28px 60px -30px rgba(23, 35, 31, 0.35);
+    }
+
+    .resume-header {
+      display: grid;
+      gap: 0.8rem;
+      padding-bottom: 1.15rem;
+      border-bottom: 2px solid var(--ink);
+    }
+
+    .resume-name {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 5vw, 2.65rem);
+      font-weight: 600;
+      line-height: 1;
+      letter-spacing: -0.045em;
+    }
+
+    .resume-role {
+      margin-top: 0.3rem;
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      color: var(--accent);
+    }
+
+    .resume-contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem 0.95rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .resume-contact a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .resume-contact a::before {
+      content: "";
+      width: 3px;
+      height: 3px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .resume-contact span:first-child {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .resume-section {
+      padding-top: 1.05rem;
+    }
+
+    .resume-section + .resume-section {
+      margin-top: 1.05rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .resume-section-title {
+      margin-bottom: 0.6rem;
+      font-family: var(--font-display);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .resume-summary {
+      max-width: 72ch;
+      color: #2e3d38;
+    }
+
+    /* Skills */
+    .skill-rows {
+      display: grid;
+      gap: 0.38rem;
+    }
+
+    .skill-row {
+      display: grid;
+      grid-template-columns: 7.6rem minmax(0, 1fr);
+      gap: 0.6rem;
+      font-size: 0.86rem;
+    }
+
+    .skill-row dt {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .skill-row dd {
+      color: #3f514b;
+    }
+
+    /* Entries */
+    .entry {
+      position: relative;
+      padding-left: 0.9rem;
+    }
+
+    .entry + .entry {
+      margin-top: 0.8rem;
+    }
+
+    .entry::before {
+      content: "";
+      position: absolute;
+      top: 0.42rem;
+      left: 0;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .entry-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.1rem 0.85rem;
+    }
+
+    .entry-title {
+      font-family: var(--font-display);
+      font-size: 0.98rem;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+    }
+
+    .entry-date {
+      flex: none;
+      font-size: 0.76rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .entry-sub {
+      margin-top: 0.06rem;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--accent);
+    }
+
+    .entry-stack {
+      margin-top: 0.12rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .entry ul {
+      display: grid;
+      gap: 0.24rem;
+      margin-top: 0.35rem;
+      font-size: 0.84rem;
+      color: #3a4b45;
+    }
+
+    .entry li::marker {
+      color: var(--accent);
+    }
+
+    .two-col {
+      display: grid;
+      gap: 1.05rem;
+    }
+
+    .cert-list {
+      display: grid;
+      gap: 0.28rem;
+      padding-left: 0;
+      list-style: none;
+      font-size: 0.85rem;
+      color: #3a4b45;
+    }
+
+    .cert-list li {
+      position: relative;
+      padding-left: 0.95rem;
+    }
+
+    .cert-list li::before {
+      content: "";
+      position: absolute;
+      top: 0.48em;
+      left: 0;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .resume-footnote {
+      margin-top: 1.25rem;
+      padding-top: 0.7rem;
+      border-top: 1px solid var(--line);
+      font-size: 0.72rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (min-width: 640px) {
+      .two-col {
+        grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+        gap: 1.6rem;
+      }
+    }
+
+    @media print {
+      @page {
+        size: A4;
+        margin: 11mm 13mm;
+      }
+
+      html {
+        /* Scale the rem-based type down slightly so everything fits on one A4 page. */
+        font-size: 14px;
+      }
+
+      body {
+        padding: 0;
+        font-size: 8.9pt;
+        line-height: 1.4;
+        background: #ffffff;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .resume-toolbar,
+      .resume-footnote {
+        display: none !important;
+      }
+
+      .resume-paper {
+        width: 100%;
+        padding: 0;
+        border-radius: 0;
+        box-shadow: none;
+      }
+
+      .resume-header {
+        gap: 0.45rem;
+        padding-bottom: 2.6mm;
+      }
+
+      .resume-name {
+        font-size: 22pt;
+      }
+
+      .resume-role {
+        margin-top: 0.15rem;
+        font-size: 9.6pt;
+      }
+
+      .resume-contact {
+        font-size: 0.74rem;
+      }
+
+      .resume-section {
+        padding-top: 2.5mm;
+      }
+
+      .resume-section + .resume-section {
+        margin-top: 2.5mm;
+      }
+
+      .resume-section-title {
+        margin-bottom: 1.3mm;
+        font-size: 7.2pt;
+      }
+
+      .skill-rows {
+        gap: 0.22rem;
+      }
+
+      .entry + .entry {
+        margin-top: 1.9mm;
+      }
+
+      .entry ul {
+        gap: 0.12rem;
+        margin-top: 0.22rem;
+      }
+
+      .two-col {
+        gap: 1.4rem;
+      }
+
+      .entry,
+      .skill-rows,
+      .cert-list {
+        break-inside: avoid;
+      }
+
+      a {
+        color: inherit;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="resume-toolbar">
+    <a class="toolbar-link" href="index.html#journey">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      Back to portfolio
+    </a>
+    <button class="toolbar-action" type="button" onclick="window.print()">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6z"/></svg>
+      Print / Save as PDF
+    </button>
+    <p class="toolbar-hint">Tip: choose “Save as PDF” as the destination in the print dialog. This toolbar won't appear in the printout.</p>
+  </div>
+
+  <main class="resume-paper" aria-label="Résumé of Alex Morgan">
+    <header class="resume-header">
+      <div>
+        <h1 class="resume-name">Alex Morgan</h1>
+        <p class="resume-role">Full-Stack Developer · Web Apps &amp; UI Engineering</p>
+      </div>
+      <address class="resume-contact" aria-label="Contact details">
+        <span>you@example.com</span>
+        <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">github.com/your-username</a>
+        <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener noreferrer">linkedin.com/in/your-username</a>
+        <a href="index.html">alex.dev</a>
+        <span>Remote-friendly</span>
+      </address>
+    </header>
+
+    <section class="resume-section" aria-labelledby="resume-summary-title">
+      <h2 class="resume-section-title" id="resume-summary-title">Summary</h2>
+      <p class="resume-summary">Full-stack developer with a designer's eye for detail and a habit of shipping. I build fast, accessible web applications with React, Node.js, and modern JavaScript — from first wireframe through API design, testing, and deployment. Currently seeking an internship or junior developer role where I can contribute from day one and keep learning.</p>
+    </section>
+
+    <section class="resume-section" aria-labelledby="resume-skills-title">
+      <h2 class="resume-section-title" id="resume-skills-title">Technical Skills</h2>
+      <dl class="skill-rows">
+        <div class="skill-row"><dt>Frontend</dt><dd>HTML5, CSS3, JavaScript (ES6+), TypeScript, React, Tailwind CSS, responsive UI</dd></div>
+        <div class="skill-row"><dt>Backend</dt><dd>Node.js, Express.js, REST APIs, MongoDB, PostgreSQL, Prisma, JWT authentication</dd></div>
+        <div class="skill-row"><dt>Tools &amp; Cloud</dt><dd>Git, GitHub, Vite, Vercel, Netlify, Postman, Figma</dd></div>
+        <div class="skill-row"><dt>Foundations</dt><dd>Data structures, algorithms, OOP, DBMS, debugging, problem solving</dd></div>
+      </dl>
+    </section>
+
+    <section class="resume-section" aria-labelledby="resume-projects-title">
+      <h2 class="resume-section-title" id="resume-projects-title">Selected Projects</h2>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">Orbit Notes — Full-Stack Markdown Workspace</h3>
+          <span class="entry-date">2025</span>
+        </div>
+        <p class="entry-stack">React · Vite · Node.js · Express · MongoDB · JWT · Tailwind CSS</p>
+        <ul>
+          <li>Built an offline-first note-taking app with JWT authentication, private workspaces, and automatic sync on reconnect.</li>
+          <li>Added instant full-text search, nested tags, and a keyboard-first command menu; designed the responsive UI and component system.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">PulseBoard — Real-Time Analytics Dashboard</h3>
+          <span class="entry-date">2025</span>
+        </div>
+        <p class="entry-stack">React · TypeScript · Recharts · Tailwind CSS · Vite</p>
+        <ul>
+          <li>Designed theme-aware, responsive charts with hover details, date comparisons, and CSV export for small product teams.</li>
+          <li>Improved perceived performance with optimistic filters, loading skeletons, and accessible keyboard navigation.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">DevDock — Curated Developer Resource Library</h3>
+          <span class="entry-date">2024</span>
+        </div>
+        <p class="entry-stack">JavaScript (ES6+) · HTML5 · CSS3 · Fuse.js · localStorage</p>
+        <ul>
+          <li>Created a searchable library of 128 resources with fuzzy search, multi-tag filters, and offline bookmarks.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">Shelfwise — Personal Library Tracker</h3>
+          <span class="entry-date">2024</span>
+        </div>
+        <p class="entry-stack">Next.js · PostgreSQL · Prisma · Tailwind CSS · Google Books API</p>
+        <ul>
+          <li>Built reading-goal tracking, book search, and genre insights with server-rendered pages and optimistic updates.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="resume-section" aria-labelledby="resume-experience-title">
+      <h2 class="resume-section-title" id="resume-experience-title">Experience</h2>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">Web Development Intern</h3>
+          <span class="entry-date">2025 — Present</span>
+        </div>
+        <p class="entry-sub">Internship Program · Remote</p>
+        <ul>
+          <li>Build responsive web applications from design specs, collaborating in sprints and participating in code reviews.</li>
+          <li>Translate requirements into clean, tested features and document components for the team.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">Freelance &amp; Personal Projects</h3>
+          <span class="entry-date">2024 — Present</span>
+        </div>
+        <p class="entry-sub">Self-directed · Remote</p>
+        <ul>
+          <li>Design and ship full-stack projects end to end — from wireframes and APIs to deployment and documentation.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="resume-section two-col" aria-label="Education and certifications">
+      <div>
+        <h2 class="resume-section-title">Education</h2>
+        <article class="entry">
+          <div class="entry-head">
+            <h3 class="entry-title">B.Tech in Computer Science &amp; Engineering</h3>
+            <span class="entry-date">2022 — 2026</span>
+          </div>
+          <p class="entry-sub">University Name · Placeholder</p>
+          <p class="entry-stack">Coursework: data structures, algorithms, DBMS, operating systems, web engineering.</p>
+        </article>
+      </div>
+
+      <div>
+        <h2 class="resume-section-title">Certifications</h2>
+        <ul class="cert-list">
+          <li>Responsive Web Design — freeCodeCamp</li>
+          <li>JavaScript Algorithms &amp; Data Structures — freeCodeCamp</li>
+          <li>Full-Stack Web Development — online program</li>
+        </ul>
+      </div>
+    </section>
+
+    <p class="resume-footnote">References and additional project details available on request.</p>
+  </main>
+</body>
+</html>

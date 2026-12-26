@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Lumina UI accessible component collection preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0d13"/>
+      <stop offset=".55" stop-color="#151b25"/>
+      <stop offset="1" stop-color="#202736"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#6ee7b7" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#6ee7b7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fca5a5" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#fca5a5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8df0cd"/>
+      <stop offset="1" stop-color="#58d3ad"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b7a2ff"/>
+      <stop offset="1" stop-color="#8b6cf7"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="24" stdDeviation="26" flood-color="#030509" flood-opacity=".62"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#030509" flood-opacity=".4"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="230" cy="140" r="320" fill="url(#glowA)"/>
+  <circle cx="1050" cy="420" r="320" fill="url(#glowB)"/>
+  <circle cx="620" cy="700" r="280" fill="url(#glowC)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+
+  <g fill="#ffffff" opacity=".55">
+    <path d="M108 122l4 10 10 4-10 4-4 10-4-10-10-4 10-4 4-10Z"/>
+    <path d="M1086 284l3 8 8 3-8 3-3 8-3-8-8-3 8-3 3-8Z"/>
+    <circle cx="640" cy="74" r="3"/>
+    <circle cx="90" cy="560" r="2.5"/>
+    <circle cx="1120" cy="680" r="3"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="132" y="122" width="410" height="490" rx="28" fill="#161c27" stroke="#ffffff" stroke-opacity=".14" stroke-width="1.5"/>
+  </g>
+  <rect x="164" y="154" width="44" height="44" rx="13" fill="url(#mint)"/>
+  <path d="M177 188l9-24 9 24h-5.4l-1.3-3.7h-4.6l-1.3 3.7H177Z" fill="#0c1a17"/>
+  <text x="224" y="176" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Lumina UI</text>
+  <text x="224" y="195" fill="#8f9bb0" font-family="Arial, Helvetica, sans-serif" font-size="12">Accessible primitives · v2.0</text>
+
+  <line x1="164" y1="224" x2="510" y2="224" stroke="#ffffff" stroke-opacity=".1" stroke-width="1.5"/>
+
+  <rect x="164" y="248" width="128" height="44" rx="22" fill="url(#mint)"/>
+  <text x="228" y="275" text-anchor="middle" fill="#0c1a17" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700">Get started</text>
+  <rect x="304" y="248" width="106" height="44" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".2" stroke-width="1.5"/>
+  <text x="357" y="275" text-anchor="middle" fill="#e7ebf3" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700">Docs</text>
+
+  <rect x="436" y="256" width="58" height="30" rx="15" fill="#2a3344"/>
+  <circle cx="478" cy="271" r="11" fill="url(#mint)"/>
+
+  <text x="164" y="334" fill="#8f9bb0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" letter-spacing="1.7">COLOR TOKENS</text>
+  <g>
+    <circle cx="180" cy="362" r="16" fill="#8df0cd"/>
+    <circle cx="220" cy="362" r="16" fill="#b7a2ff"/>
+    <circle cx="260" cy="362" r="16" fill="#fca5a5"/>
+    <circle cx="300" cy="362" r="16" fill="#7dd3fc"/>
+    <circle cx="340" cy="362" r="16" fill="#fde68a"/>
+    <circle cx="380" cy="362" r="16" fill="#f5f2e9"/>
+    <circle cx="420" cy="362" r="16" fill="#3c4659"/>
+  </g>
+
+  <text x="164" y="416" fill="#8f9bb0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" letter-spacing="1.7">TYPE SCALE</text>
+  <text x="164" y="482" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700">Aa</text>
+  <rect x="264" y="444" width="164" height="13" rx="6.5" fill="#e7ebf3"/>
+  <rect x="264" y="467" width="128" height="9" rx="4.5" fill="#8f9bb0" opacity=".7"/>
+  <rect x="264" y="484" width="96" height="9" rx="4.5" fill="#8f9bb0" opacity=".42"/>
+
+  <line x1="164" y1="522" x2="510" y2="522" stroke="#ffffff" stroke-opacity=".1" stroke-width="1.5"/>
+  <text x="164" y="552" fill="#c9d1df" font-family="Arial, Helvetica, sans-serif" font-size="12.5">Spacing rhythm</text>
+  <rect x="164" y="568" width="346" height="8" rx="4" fill="#2a3344"/>
+  <rect x="164" y="568" width="228" height="8" rx="4" fill="url(#violet)"/>
+  <circle cx="392" cy="572" r="11" fill="#ffffff"/>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700">
+    <rect x="164" y="592" width="64" height="24" rx="12" fill="#8df0cd" fill-opacity=".14"/>
+    <text x="196" y="608" text-anchor="middle" fill="#8df0cd">AA+</text>
+    <rect x="236" y="592" width="78" height="24" rx="12" fill="#b7a2ff" fill-opacity=".14"/>
+    <text x="275" y="608" text-anchor="middle" fill="#c6b5ff">Focus</text>
+    <rect x="322" y="592" width="88" height="24" rx="12" fill="#fca5a5" fill-opacity=".13"/>
+    <text x="366" y="608" text-anchor="middle" fill="#ffbdbd">Motion safe</text>
+  </g>
+
+  <g filter="url(#soft)">
+    <rect x="606" y="94" width="454" height="214" rx="26" fill="#f7f8fb"/>
+  </g>
+  <text x="636" y="138" fill="#141b26" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Accessible modal</text>
+  <circle cx="1024" cy="130" r="15" fill="#edf0f6"/>
+  <path d="M1018 124l12 12M1030 124l-12 12" stroke="#6e788a" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="636" y="158" width="352" height="10" rx="5" fill="#c7cedb"/>
+  <rect x="636" y="178" width="292" height="10" rx="5" fill="#d9dee8"/>
+  <rect x="636" y="198" width="226" height="10" rx="5" fill="#d9dee8"/>
+  <rect x="636" y="238" width="124" height="40" rx="20" fill="url(#violet)"/>
+  <text x="698" y="263" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Confirm</text>
+  <rect x="772" y="238" width="100" height="40" rx="20" fill="#ffffff" stroke="#d7dce6" stroke-width="1.5"/>
+  <text x="822" y="263" text-anchor="middle" fill="#3d4658" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Cancel</text>
+  <rect x="912" y="246" width="48" height="26" rx="13" fill="#dce4f0"/>
+  <circle cx="946" cy="259" r="9" fill="#6b8afd"/>
+
+  <g filter="url(#soft)">
+    <rect x="660" y="344" width="400" height="264" rx="26" fill="#18202d" stroke="#ffffff" stroke-opacity=".13" stroke-width="1.5"/>
+  </g>
+  <rect x="688" y="372" width="78" height="30" rx="15" fill="#8df0cd" fill-opacity=".14"/>
+  <text x="727" y="392" text-anchor="middle" fill="#8df0cd" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Buttons</text>
+  <text x="786" y="392" fill="#8491a6" font-family="Arial, Helvetica, sans-serif" font-size="12">Inputs</text>
+  <text x="850" y="392" fill="#8491a6" font-family="Arial, Helvetica, sans-serif" font-size="12">Cards</text>
+  <line x1="688" y1="424" x2="1032" y2="424" stroke="#ffffff" stroke-opacity=".1" stroke-width="1.5"/>
+  <rect x="688" y="424" width="78" height="3" rx="1.5" fill="#8df0cd"/>
+
+  <rect x="688" y="448" width="344" height="46" rx="13" fill="#0f1520" stroke="#8df0cd" stroke-opacity=".65" stroke-width="1.5"/>
+  <text x="706" y="476" fill="#7f8ca1" font-family="Arial, Helvetica, sans-serif" font-size="12.5">you@example.com</text>
+  <circle cx="1008" cy="471" r="11" fill="#8df0cd" fill-opacity=".2"/>
+  <path d="M1003 471l4 4 6-7" fill="none" stroke="#8df0cd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="688" y="512" width="160" height="62" rx="15" fill="#0f1520" stroke="#ffffff" stroke-opacity=".1" stroke-width="1.5"/>
+  <text x="706" y="537" fill="#8f9bb0" font-family="Arial, Helvetica, sans-serif" font-size="10.5">Progress</text>
+  <text x="706" y="559" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">72%</text>
+  <circle cx="806" cy="543" r="18" fill="none" stroke="#273142" stroke-width="5"/>
+  <circle cx="806" cy="543" r="18" fill="none" stroke="#b7a2ff" stroke-width="5" stroke-linecap="round" stroke-dasharray="81 114" transform="rotate(-90 806 543)"/>
+
+  <rect x="866" y="512" width="166" height="62" rx="15" fill="#0f1520" stroke="#ffffff" stroke-opacity=".1" stroke-width="1.5"/>
+  <circle cx="890" cy="536" r="9" fill="#fca5a5"/>
+  <rect x="910" y="531" width="88" height="8" rx="4" fill="#dfe6f2" opacity=".8"/>
+  <rect x="882" y="554" width="132" height="7" rx="3.5" fill="#7e8ba0" opacity=".55"/>
+
+  <g filter="url(#soft)">
+    <rect x="566" y="596" width="252" height="58" rx="29" fill="url(#violet)"/>
+  </g>
+  <path d="M598 615l4 10 10 4-10 4-4 10-4-10-10-4 10-4 4-10Z" fill="#1b132e" transform="translate(0 -4) scale(.9) translate(66 66)"/>
+  <text x="636" y="630" fill="#1a1230" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700">24 components</text>
+
+  <g filter="url(#soft)">
+    <rect x="884" y="606" width="196" height="54" rx="27" fill="#8df0cd"/>
+  </g>
+  <circle cx="914" cy="633" r="12" fill="#0c1a17"/>
+  <path d="M908 633l4 4 8-8" fill="none" stroke="#8df0cd" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="936" y="638" fill="#0c1a17" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700">Copied to clipboard</text>
+</svg>

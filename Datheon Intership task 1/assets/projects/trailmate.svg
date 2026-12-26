@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="TrailMate weather-aware trip planner preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c3a4a"/>
+      <stop offset=".55" stop-color="#1b7b87"/>
+      <stop offset="1" stop-color="#8fd3d3"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffe3a1" stop-opacity=".95"/>
+      <stop offset=".45" stop-color="#ffd166" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#ffd166" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mapBase" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9f3e6"/>
+      <stop offset="1" stop-color="#cfe6d8"/>
+    </linearGradient>
+    <linearGradient id="routeGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ef6a55"/>
+      <stop offset="1" stop-color="#ffb347"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity=".14"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="26" stdDeviation="28" flood-color="#04222c" flood-opacity=".5"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#04222c" flood-opacity=".3"/>
+    </filter>
+    <clipPath id="mapClip">
+      <rect x="110" y="116" width="710" height="526" rx="26"/>
+    </clipPath>
+    <clipPath id="weatherClip">
+      <rect x="756" y="116" width="330" height="224" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="1060" cy="80" r="300" fill="url(#sunGlow)"/>
+  <circle cx="1060" cy="82" r="66" fill="#ffe3a1" opacity=".9"/>
+  <rect width="1200" height="750" fill="url(#dots)" opacity=".55"/>
+
+  <g fill="#ffffff" opacity=".55">
+    <ellipse cx="90" cy="86" rx="42" ry="17"/>
+    <ellipse cx="126" cy="76" rx="30" ry="17"/>
+    <ellipse cx="58" cy="76" rx="24" ry="13"/>
+    <ellipse cx="1148" cy="314" rx="34" ry="14" opacity=".6"/>
+    <ellipse cx="1178" cy="306" rx="24" ry="13" opacity=".6"/>
+  </g>
+  <g fill="none" stroke="#e8fbff" stroke-width="2.5" stroke-linecap="round" opacity=".55">
+    <path d="M820 70c8-8 16-8 24 0 8-8 16-8 24 0"/>
+    <path d="M884 48c6-6 12-6 18 0 6-6 12-6 18 0"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="110" y="116" width="710" height="526" rx="26" fill="url(#mapBase)" stroke="#ffffff" stroke-opacity=".55" stroke-width="2"/>
+  </g>
+  <g clip-path="url(#mapClip)">
+    <rect x="110" y="116" width="710" height="526" fill="url(#mapBase)"/>
+
+    <path d="M110 470c96-38 164-22 240 18s172 62 266 18 148-72 204-40v176H110V470Z" fill="#b8dcc6" opacity=".85"/>
+    <path d="M446 116c56 44 98 90 78 148s-22 114 34 152 122 26 162 74 84 92 148 94V116H446Z" fill="#d5ead6"/>
+    <path d="M110 196c72 10 116 44 152 88s42 92 104 108 88 28 104 70-14 84 20 122 40 58 40 58H110V196Z" fill="#c3e1d1" opacity=".7"/>
+
+    <path d="M720 260c42-38 86-40 124-6s10 88-34 102-90-10-104-44 14-52 14-52Z" fill="#a9d9e6"/>
+    <path d="M214 366c28-28 66-30 94-6s12 64-26 76-66-8-76-32 8-38 8-38Z" fill="#a9d9e6"/>
+    <path d="M100 604c104-40 212-30 316 16s226 52 404 10" fill="none" stroke="#f8fbf4" stroke-width="18" stroke-linecap="round" opacity=".82"/>
+    <path d="M430 120c8 106 74 158 138 196s98 94 102 184 30 104 80 138" fill="none" stroke="#f8fbf4" stroke-width="12" stroke-linecap="round" opacity=".78"/>
+    <path d="M100 604c104-40 212-30 316 16s226 52 404 10" fill="none" stroke="#dbe7da" stroke-width="2" stroke-dasharray="10 14" opacity=".9"/>
+
+    <g fill="#84bb96" opacity=".8">
+      <circle cx="196" cy="242" r="14"/><circle cx="218" cy="232" r="11"/><circle cx="236" cy="246" r="13"/>
+      <circle cx="654" cy="482" r="16"/><circle cx="678" cy="470" r="12"/><circle cx="698" cy="488" r="14"/>
+      <circle cx="540" cy="192" r="12"/><circle cx="562" cy="184" r="9"/><circle cx="580" cy="198" r="11"/>
+      <circle cx="318" cy="548" r="12"/><circle cx="338" cy="538" r="10"/><circle cx="356" cy="552" r="12"/>
+    </g>
+    <g fill="#5b9b7c" opacity=".75">
+      <path d="M186 268l10-20 10 20h-6v12h-8v-12h-6Z"/>
+      <path d="M646 510l11-22 11 22h-7v13h-8v-13h-7Z"/>
+      <path d="M550 214l9-18 9 18h-5.5v11h-7v-11H550Z"/>
+    </g>
+
+    <path d="M228 516c74-28 124-92 178-122 52-30 96-22 136-62 38-38 46-78 82-100" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round" opacity=".85"/>
+    <path d="M228 516c74-28 124-92 178-122 52-30 96-22 136-62 38-38 46-78 82-100" fill="none" stroke="url(#routeGrad)" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 16"/>
+
+    <circle cx="228" cy="516" r="15" fill="#ffffff"/>
+    <circle cx="228" cy="516" r="8" fill="#1f8a70"/>
+    <text x="252" y="521" fill="#245045" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700">Trailhead</text>
+
+    <g transform="translate(352 376)">
+      <path d="M0 8C-14 8-24-2-24-16c0-15 11-26 24-26s24 11 24 26C24-2 14 8 0 8Z" fill="#ef6a55"/>
+      <circle cx="0" cy="-16" r="9" fill="#fff5ea"/>
+      <text x="0" y="36" text-anchor="middle" fill="#245045" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700">Pine Ridge</text>
+    </g>
+
+    <g transform="translate(622 232)">
+      <path d="M0 8C-14 8-24-2-24-16c0-15 11-26 24-26s24 11 24 26C24-2 14 8 0 8Z" fill="#f0a53c"/>
+      <circle cx="0" cy="-16" r="9" fill="#fff8e8"/>
+      <text x="0" y="36" text-anchor="middle" fill="#245045" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700">Lookout Point</text>
+    </g>
+
+    <rect x="138" y="142" width="184" height="44" rx="14" fill="#ffffff" fill-opacity=".92"/>
+    <circle cx="162" cy="164" r="8" fill="#1f8a70"/>
+    <text x="178" y="160" fill="#23443b" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Pine Ridge Loop</text>
+    <text x="178" y="175" fill="#7b958a" font-family="Arial, Helvetica, sans-serif" font-size="10.5">8.2 km · Moderate</text>
+
+    <g transform="translate(742 574)">
+      <circle cx="0" cy="0" r="34" fill="#ffffff" fill-opacity=".94"/>
+      <circle cx="0" cy="0" r="25" fill="none" stroke="#d9e9e1" stroke-width="2"/>
+      <path d="M0-19 6 4 0 0-6 4 0-19Z" fill="#ef6a55"/>
+      <path d="M0 19 6 4 0 8-6 4 0 19Z" fill="#89a89b"/>
+      <text x="0" y="-29" text-anchor="middle" fill="#47665c" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="700">N</text>
+    </g>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="756" y="116" width="330" height="224" rx="24" fill="#fffdf7"/>
+  </g>
+  <g clip-path="url(#weatherClip)">
+    <circle cx="1048" cy="126" r="92" fill="#ffe7a8" opacity=".55"/>
+    <text x="780" y="154" fill="#8a9a93" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4">SATURDAY · PINE RIDGE</text>
+    <text x="780" y="206" fill="#152f2a" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700">22°</text>
+    <text x="862" y="186" fill="#435f57" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Mostly sunny</text>
+    <text x="862" y="205" fill="#8a9a93" font-family="Arial, Helvetica, sans-serif" font-size="11.5">Perfect for a hike</text>
+
+    <circle cx="1008" cy="162" r="24" fill="#ffcf5c"/>
+    <g stroke="#ffcf5c" stroke-width="3.5" stroke-linecap="round">
+      <path d="M1008 124v-9M1008 209v-9M970 162h-9M1055 162h-9M981 135l-6-6M1041 195l-6-6M1035 135l6-6M975 195l6-6"/>
+    </g>
+    <g fill="#ffffff">
+      <ellipse cx="1024" cy="180" rx="28" ry="14"/>
+      <ellipse cx="1002" cy="186" rx="20" ry="11"/>
+      <ellipse cx="1042" cy="188" rx="18" ry="10"/>
+    </g>
+
+    <line x1="780" y1="232" x2="1062" y2="232" stroke="#e9e5d9" stroke-width="1.5"/>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle">
+      <text x="814" y="254" fill="#8a9a93" font-weight="700">SUN</text>
+      <circle cx="814" cy="276" r="9" fill="#ffcf5c"/>
+      <text x="814" y="308" fill="#152f2a" font-weight="700">23°</text>
+      <text x="814" y="325" fill="#9aa8a2">14°</text>
+
+      <text x="896" y="254" fill="#8a9a93" font-weight="700">MON</text>
+      <ellipse cx="896" cy="276" rx="13" ry="8" fill="#c8d8dd"/>
+      <ellipse cx="902" cy="272" rx="8" ry="6" fill="#ffffff"/>
+      <text x="896" y="308" fill="#152f2a" font-weight="700">19°</text>
+      <text x="896" y="325" fill="#9aa8a2">13°</text>
+
+      <text x="978" y="254" fill="#8a9a93" font-weight="700">TUE</text>
+      <circle cx="978" cy="276" r="9" fill="#ffcf5c"/>
+      <text x="978" y="308" fill="#152f2a" font-weight="700">25°</text>
+      <text x="978" y="325" fill="#9aa8a2">15°</text>
+
+      <text x="1042" y="254" fill="#8a9a93" font-weight="700">WED</text>
+      <ellipse cx="1042" cy="276" rx="12" ry="8" fill="#c8d8dd"/>
+      <text x="1042" y="308" fill="#152f2a" font-weight="700">20°</text>
+      <text x="1042" y="325" fill="#9aa8a2">12°</text>
+    </g>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="788" y="362" width="298" height="280" rx="24" fill="#0b3540" fill-opacity=".82" stroke="#ffffff" stroke-opacity=".18" stroke-width="1.5"/>
+  </g>
+  <text x="814" y="402" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Weekend plan</text>
+  <text x="814" y="422" fill="#a9c9cd" font-family="Arial, Helvetica, sans-serif" font-size="11.5">2 days · 3 stops · 1 cozy cabin</text>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12.5">
+    <rect x="814" y="444" width="20" height="20" rx="7" fill="#ffd166"/>
+    <path d="M820 454l3 3 5-6" fill="none" stroke="#173b3f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="846" y="459" fill="#edf7f7" font-weight="700">Morning ridge hike</text>
+    <text x="846" y="476" fill="#8fb5ba" font-size="11">8:00 AM · 3 hrs</text>
+
+    <rect x="814" y="496" width="20" height="20" rx="7" fill="#ffd166"/>
+    <path d="M820 506l3 3 5-6" fill="none" stroke="#173b3f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="846" y="511" fill="#edf7f7" font-weight="700">Picnic by the lake</text>
+    <text x="846" y="528" fill="#8fb5ba" font-size="11">12:30 PM · 1.5 hrs</text>
+
+    <rect x="814" y="548" width="20" height="20" rx="7" fill="none" stroke="#6f999f" stroke-width="2"/>
+    <text x="846" y="563" fill="#edf7f7" font-weight="700">Sunset at Lookout Point</text>
+    <text x="846" y="580" fill="#8fb5ba" font-size="11">6:15 PM · Golden hour</text>
+  </g>
+
+  <rect x="814" y="598" width="246" height="28" rx="9" fill="#ffffff" fill-opacity=".08"/>
+  <text x="826" y="616" fill="#c6dde0" font-family="Arial, Helvetica, sans-serif" font-size="10.5">☀ Pack: layers, water, trail snacks</text>
+
+  <g filter="url(#soft)">
+    <rect x="782" y="668" width="310" height="46" rx="23" fill="#ffd166"/>
+  </g>
+  <text x="937" y="696" text-anchor="middle" fill="#173b3f" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Save this trip</text>
+</svg>

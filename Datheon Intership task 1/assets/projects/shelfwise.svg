@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Shelfwise personal library tracker preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#853f30"/>
+      <stop offset=".5" stop-color="#c36b48"/>
+      <stop offset="1" stop-color="#eba66f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffefd2" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#ffefd2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="coverA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16544d"/>
+      <stop offset="1" stop-color="#0c3531"/>
+    </linearGradient>
+    <linearGradient id="coverB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d86b4b"/>
+      <stop offset="1" stop-color="#a8432c"/>
+    </linearGradient>
+    <linearGradient id="coverC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9b34c"/>
+      <stop offset="1" stop-color="#c88824"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#3b1b10" opacity=".15"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="28" stdDeviation="28" flood-color="#3a160b" flood-opacity=".42"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#5f2a17" flood-opacity=".2"/>
+    </filter>
+    <clipPath id="windowClip">
+      <rect x="140" y="105" width="920" height="560" rx="26"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="1000" cy="60" r="330" fill="url(#glow)" opacity=".7"/>
+  <circle cx="110" cy="700" r="260" fill="#5c2417" opacity=".22"/>
+  <rect width="1200" height="750" fill="url(#dots)"/>
+
+  <circle cx="1030" cy="162" r="86" fill="none" stroke="#fff4e2" stroke-opacity=".22" stroke-width="2" stroke-dasharray="7 10"/>
+  <circle cx="128" cy="620" r="52" fill="none" stroke="#fff4e2" stroke-opacity=".18" stroke-width="2"/>
+  <path d="M150 78l7 16 16 7-16 7-7 16-7-16-16-7 16-7 7-16Z" fill="#ffe2b3" opacity=".75"/>
+  <circle cx="1098" cy="590" r="5" fill="#ffe2b3" opacity=".65"/>
+  <circle cx="78" cy="300" r="4" fill="#ffe2b3" opacity=".55"/>
+
+  <g filter="url(#shadow)">
+    <rect x="140" y="105" width="920" height="560" rx="26" fill="#fffaf1" stroke="#ffffff" stroke-opacity=".55" stroke-width="2"/>
+  </g>
+  <g clip-path="url(#windowClip)">
+    <rect x="140" y="105" width="920" height="58" fill="#f4e7d6"/>
+    <line x1="140" y1="163" x2="1060" y2="163" stroke="#e6d5c0" stroke-width="1.5"/>
+    <circle cx="172" cy="134" r="6" fill="#d76b4b"/>
+    <circle cx="194" cy="134" r="6" fill="#e9b34c"/>
+    <circle cx="216" cy="134" r="6" fill="#58a27f"/>
+    <rect x="490" y="121" width="220" height="26" rx="8" fill="#fffaf1"/>
+    <text x="600" y="139" text-anchor="middle" fill="#9a7c67" font-family="Arial, Helvetica, sans-serif" font-size="12.5">shelfwise / my library</text>
+
+    <rect x="140" y="163" width="208" height="502" fill="#f9eddf"/>
+    <line x1="348" y1="163" x2="348" y2="665" stroke="#ecdbc8" stroke-width="1.5"/>
+
+    <rect x="166" y="190" width="36" height="36" rx="11" fill="#c3603f"/>
+    <path d="M177 200h5v16h-5zM185 200h10v16h-10z" fill="#fff4e3"/>
+    <text x="212" y="206" fill="#3b2a21" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Shelfwise</text>
+    <text x="212" y="221" fill="#a88b78" font-family="Arial, Helvetica, sans-serif" font-size="11">read more, scroll less</text>
+
+    <g font-family="Arial, Helvetica, sans-serif" font-size="13">
+      <rect x="156" y="258" width="176" height="40" rx="11" fill="#f0dcc6"/>
+      <rect x="156" y="258" width="4" height="40" rx="2" fill="#c3603f"/>
+      <rect x="174" y="270" width="16" height="16" rx="4" fill="#c3603f" fill-opacity=".24"/>
+      <text x="200" y="283" fill="#3b2a21" font-weight="700">Library</text>
+
+      <rect x="174" y="316" width="16" height="16" rx="4" fill="#c3603f" fill-opacity=".12"/>
+      <text x="200" y="329" fill="#8f7462">Reading goal</text>
+
+      <rect x="174" y="360" width="16" height="16" rx="4" fill="#c3603f" fill-opacity=".12"/>
+      <text x="200" y="373" fill="#8f7462">Wishlist</text>
+
+      <rect x="174" y="404" width="16" height="16" rx="4" fill="#c3603f" fill-opacity=".12"/>
+      <text x="200" y="417" fill="#8f7462">Stats</text>
+    </g>
+
+    <rect x="156" y="506" width="176" height="132" rx="16" fill="#fffaf2" stroke="#ecdccb" stroke-width="1.5"/>
+    <text x="172" y="532" fill="#a88b78" font-family="Arial, Helvetica, sans-serif" font-size="10.5" letter-spacing="1.4">THIS YEAR</text>
+    <text x="172" y="574" fill="#3b2a21" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700">12</text>
+    <text x="220" y="574" fill="#a88b78" font-family="Arial, Helvetica, sans-serif" font-size="12">books read</text>
+    <rect x="172" y="594" width="144" height="8" rx="4" fill="#f0e2d2"/>
+    <rect x="172" y="594" width="102" height="8" rx="4" fill="#c3603f"/>
+    <text x="172" y="620" fill="#a88b78" font-family="Arial, Helvetica, sans-serif" font-size="11">On track for 18 this year</text>
+
+    <text x="380" y="198" fill="#3b2a21" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">My Library</text>
+    <text x="380" y="219" fill="#a18470" font-family="Arial, Helvetica, sans-serif" font-size="12.5">A quiet corner for everything you're reading.</text>
+    <rect x="902" y="178" width="128" height="40" rx="12" fill="#bf5b3c"/>
+    <path d="M924 198h14M931 191v14" stroke="#fff4e3" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="946" y="203" fill="#fff4e3" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Add a book</text>
+
+    <g filter="url(#soft)">
+      <rect x="380" y="242" width="650" height="68" rx="16" fill="#fff3e4" stroke="#eedbc7" stroke-width="1.5"/>
+    </g>
+    <circle cx="414" cy="276" r="17" fill="#f3dec7"/>
+    <circle cx="414" cy="276" r="9" fill="none" stroke="#be5c3c" stroke-width="3" stroke-dasharray="42 57" transform="rotate(-90 414 276)"/>
+    <text x="444" y="270" fill="#3b2a21" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700">2025 Reading Goal</text>
+    <text x="444" y="288" fill="#a18470" font-family="Arial, Helvetica, sans-serif" font-size="11.5">8 of 12 books read — 4 to go</text>
+    <rect x="742" y="269" width="264" height="9" rx="4.5" fill="#ecd9c4"/>
+    <rect x="742" y="269" width="176" height="9" rx="4.5" fill="#c3603f"/>
+    <text x="1010" y="294" text-anchor="end" fill="#c3603f" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">67%</text>
+
+    <text x="380" y="338" fill="#8f7462" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1.3">CURRENTLY READING</text>
+    <text x="1030" y="338" text-anchor="end" fill="#b29581" font-family="Arial, Helvetica, sans-serif" font-size="11.5">See all →</text>
+
+    <g filter="url(#soft)">
+      <rect x="380" y="352" width="650" height="144" rx="18" fill="#ffffff" stroke="#ecdccb" stroke-width="1.5"/>
+    </g>
+    <rect x="398" y="368" width="88" height="112" rx="9" fill="url(#coverA)"/>
+    <rect x="406" y="368" width="5" height="112" fill="#082c28" opacity=".55"/>
+    <circle cx="446" cy="405" r="23" fill="none" stroke="#f0c47b" stroke-width="2.5" opacity=".9"/>
+    <path d="M432 417c9-8 19-8 28 0" fill="none" stroke="#f0c47b" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="446" cy="400" r="6" fill="#f0c47b"/>
+    <rect x="420" y="446" width="46" height="6" rx="3" fill="#fbf1dd" opacity=".88"/>
+    <rect x="430" y="458" width="26" height="5" rx="2.5" fill="#fbf1dd" opacity=".5"/>
+
+    <text x="508" y="386" fill="#3b2a21" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">The Design of Everyday Things</text>
+    <text x="508" y="407" fill="#a18470" font-family="Arial, Helvetica, sans-serif" font-size="12.5">Don Norman · Nonfiction</text>
+    <g fill="#e9b34c">
+      <path d="M512 422l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5-3.6-3.5 5-.7 2.2-4.6Z"/>
+      <path d="M530 422l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5-3.6-3.5 5-.7 2.2-4.6Z"/>
+      <path d="M548 422l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5-3.6-3.5 5-.7 2.2-4.6Z"/>
+      <path d="M566 422l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5-3.6-3.5 5-.7 2.2-4.6Z"/>
+      <path d="M584 422l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5-3.6-3.5 5-.7 2.2-4.6Z" opacity=".35"/>
+    </g>
+    <rect x="508" y="455" width="430" height="9" rx="4.5" fill="#f3e7d9"/>
+    <rect x="508" y="455" width="262" height="9" rx="4.5" fill="#c3603f"/>
+    <text x="508" y="482" fill="#a18470" font-family="Arial, Helvetica, sans-serif" font-size="11.5">Page 164 of 272</text>
+    <text x="950" y="482" text-anchor="end" fill="#c3603f" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700">60%</text>
+
+    <text x="380" y="532" fill="#8f7462" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1.3">NEXT ON THE SHELF</text>
+    <g>
+      <rect x="380" y="546" width="88" height="98" rx="8" fill="url(#coverB)"/>
+      <path d="M396 612l18-28 12 16 10-12 16 24H396Z" fill="#ffe9d2" opacity=".82"/>
+      <circle cx="448" cy="568" r="7" fill="#ffe9d2" opacity=".72"/>
+
+      <rect x="480" y="546" width="88" height="98" rx="8" fill="url(#coverC)"/>
+      <path d="M497 568h54M497 580h38M497 592h46" stroke="#4a3106" stroke-width="5" stroke-linecap="round" opacity=".72"/>
+      <rect x="497" y="612" width="30" height="8" rx="4" fill="#4a3106" opacity=".6"/>
+
+      <rect x="580" y="546" width="88" height="98" rx="8" fill="#2c4a6e"/>
+      <circle cx="624" cy="586" r="24" fill="none" stroke="#f3d9a4" stroke-width="2.5"/>
+      <path d="M602 612c10-14 34-14 44 0" fill="none" stroke="#f3d9a4" stroke-width="2.5"/>
+      <circle cx="624" cy="580" r="6" fill="#f3d9a4"/>
+
+      <rect x="680" y="546" width="88" height="98" rx="8" fill="#eadcc8"/>
+      <rect x="696" y="562" width="56" height="56" rx="28" fill="#f7efe2"/>
+      <path d="M708 590c6-12 14-18 26-20M712 602c10-4 20-10 26-20" fill="none" stroke="#bd5c3d" stroke-width="4" stroke-linecap="round"/>
+
+      <rect x="780" y="546" width="88" height="98" rx="8" fill="#f5e9da" stroke="#e3cdb6" stroke-width="1.5" stroke-dasharray="6 6"/>
+      <path d="M824 580v30M809 595h30" stroke="#b39580" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <g filter="url(#soft)">
+    <circle cx="1012" cy="146" r="58" fill="#fff8ee"/>
+    <circle cx="1012" cy="146" r="44" fill="none" stroke="#f0dfcf" stroke-width="9"/>
+    <circle cx="1012" cy="146" r="44" fill="none" stroke="#c3603f" stroke-width="9" stroke-linecap="round" stroke-dasharray="184 277" transform="rotate(-90 1012 146)"/>
+  </g>
+  <text x="1012" y="144" text-anchor="middle" fill="#3b2a21" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">8/12</text>
+  <text x="1012" y="162" text-anchor="middle" fill="#a18470" font-family="Arial, Helvetica, sans-serif" font-size="10.5">books</text>
+</svg>

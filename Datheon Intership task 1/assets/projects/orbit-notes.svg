@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Orbit Notes app preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#082c23"/>
+      <stop offset=".55" stop-color="#0f5a46"/>
+      <stop offset="1" stop-color="#2f9a75"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#d5f58f" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#d5f58f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="planet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e4f9a8"/>
+      <stop offset="1" stop-color="#6fe0b7"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7fe6bf"/>
+      <stop offset="1" stop-color="#c9f289"/>
+    </linearGradient>
+    <linearGradient id="window" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10231e"/>
+      <stop offset="1" stop-color="#0a1714"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity=".16"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="28" stdDeviation="30" flood-color="#03130e" flood-opacity=".55"/>
+    </filter>
+    <clipPath id="windowClip">
+      <rect x="130" y="115" width="940" height="555" rx="26"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="1020" cy="90" r="310" fill="url(#glow)" opacity=".55"/>
+  <rect width="1200" height="750" fill="url(#dots)" opacity=".55"/>
+  <circle cx="140" cy="650" r="220" fill="#031b14" opacity=".2"/>
+
+  <g opacity=".9">
+    <ellipse cx="1004" cy="142" rx="116" ry="28" fill="none" stroke="#e8fbc8" stroke-width="3" opacity=".55" transform="rotate(-18 1004 142)"/>
+    <circle cx="1004" cy="142" r="62" fill="url(#planet)"/>
+    <path d="M960 112c26 10 58 10 88-2" fill="none" stroke="#0c4b3a" stroke-width="5" stroke-linecap="round" opacity=".28"/>
+    <path d="M948 152c32 12 74 10 108-8" fill="none" stroke="#0c4b3a" stroke-width="5" stroke-linecap="round" opacity=".22"/>
+    <ellipse cx="1004" cy="142" rx="116" ry="28" fill="none" stroke="#f4ffe0" stroke-width="3" opacity=".9" transform="rotate(-18 1004 142)" stroke-dasharray="150 400" stroke-dashoffset="-40"/>
+  </g>
+  <g fill="#eaffd0" opacity=".75">
+    <circle cx="1080" cy="290" r="3"/>
+    <circle cx="860" cy="88" r="2.5"/>
+    <circle cx="1130" cy="470" r="2"/>
+    <circle cx="70" cy="180" r="2.5"/>
+    <circle cx="250" cy="70" r="2"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="130" y="115" width="940" height="555" rx="26" fill="url(#window)" stroke="#ffffff" stroke-opacity=".14" stroke-width="2"/>
+  </g>
+  <g clip-path="url(#windowClip)">
+    <rect x="130" y="115" width="940" height="56" fill="#ffffff" fill-opacity=".045"/>
+    <line x1="130" y1="171" x2="1070" y2="171" stroke="#ffffff" stroke-opacity=".08" stroke-width="1.5"/>
+    <circle cx="166" cy="143" r="6" fill="#ff7a70"/>
+    <circle cx="188" cy="143" r="6" fill="#ffd166"/>
+    <circle cx="210" cy="143" r="6" fill="#7fe6bf"/>
+    <rect x="520" y="131" width="160" height="24" rx="8" fill="#ffffff" fill-opacity=".06"/>
+    <text x="600" y="148" text-anchor="middle" fill="#9dbab0" font-family="Arial, Helvetica, sans-serif" font-size="13">orbit-notes / workspace</text>
+    <circle cx="1036" cy="143" r="4" fill="#7fe6bf"/>
+    <text x="1026" y="147" text-anchor="end" fill="#8dc9b5" font-family="Arial, Helvetica, sans-serif" font-size="12">synced</text>
+
+    <rect x="130" y="171" width="240" height="499" fill="#091512" fill-opacity=".72"/>
+    <line x1="370" y1="171" x2="370" y2="670" stroke="#ffffff" stroke-opacity=".07" stroke-width="1.5"/>
+
+    <rect x="154" y="194" width="30" height="30" rx="9" fill="url(#accent)"/>
+    <path d="M164 216l7-13 7 13h-4.2l-1-2.2h-3.8l-1 2.2H164Z" fill="#0a2c22"/>
+    <rect x="194" y="200" width="86" height="9" rx="4.5" fill="#e8f6ef" opacity=".9"/>
+    <rect x="194" y="215" width="52" height="6" rx="3" fill="#7d9a90" opacity=".7"/>
+
+    <g font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#a9c2b9">
+      <rect x="150" y="254" width="200" height="38" rx="11" fill="#143a2f"/>
+      <rect x="150" y="254" width="4" height="38" rx="2" fill="#9cebbf"/>
+      <rect x="166" y="265" width="16" height="16" rx="5" fill="#9cebbf" fill-opacity=".22"/>
+      <rect x="192" y="268" width="86" height="9" rx="4.5" fill="#e9f8f1"/>
+      <text x="326" y="278" text-anchor="end" fill="#7fa99a" font-size="11">12</text>
+
+      <rect x="166" y="309" width="16" height="16" rx="5" fill="#ffffff" fill-opacity=".07"/>
+      <rect x="192" y="312" width="104" height="8" rx="4" fill="#b5cbc2" opacity=".6"/>
+      <text x="326" y="321" text-anchor="end" fill="#68867c" font-size="11">8</text>
+
+      <rect x="166" y="353" width="16" height="16" rx="5" fill="#ffffff" fill-opacity=".07"/>
+      <rect x="192" y="356" width="76" height="8" rx="4" fill="#b5cbc2" opacity=".5"/>
+      <text x="326" y="365" text-anchor="end" fill="#68867c" font-size="11">5</text>
+
+      <rect x="166" y="397" width="16" height="16" rx="5" fill="#ffffff" fill-opacity=".07"/>
+      <rect x="192" y="400" width="94" height="8" rx="4" fill="#b5cbc2" opacity=".5"/>
+      <text x="326" y="409" text-anchor="end" fill="#68867c" font-size="11">4</text>
+
+      <rect x="166" y="441" width="16" height="16" rx="5" fill="#ffffff" fill-opacity=".07"/>
+      <rect x="192" y="444" width="66" height="8" rx="4" fill="#b5cbc2" opacity=".5"/>
+    </g>
+
+    <text x="154" y="512" fill="#64877b" font-family="Arial, Helvetica, sans-serif" font-size="10.5" letter-spacing="1.8">TAGS</text>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#a9c2b9">
+      <rect x="152" y="526" width="64" height="28" rx="9" fill="#ffffff" fill-opacity=".06"/>
+      <text x="184" y="544" text-anchor="middle">ideas</text>
+      <rect x="224" y="526" width="68" height="28" rx="9" fill="#ffffff" fill-opacity=".06"/>
+      <text x="258" y="544" text-anchor="middle">work</text>
+      <rect x="152" y="562" width="76" height="28" rx="9" fill="#ffffff" fill-opacity=".06"/>
+      <text x="190" y="580" text-anchor="middle">reading</text>
+      <rect x="236" y="562" width="64" height="28" rx="9" fill="#ffffff" fill-opacity=".06"/>
+      <text x="268" y="580" text-anchor="middle">snippets</text>
+    </g>
+    <rect x="152" y="612" width="196" height="40" rx="12" fill="url(#accent)"/>
+    <path d="M176 632h14M183 625v14" stroke="#08271e" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="200" y="637" fill="#08271e" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">New note</text>
+
+    <g font-family="Arial, Helvetica, sans-serif">
+      <rect x="400" y="197" width="82" height="26" rx="13" fill="#9cebbf" fill-opacity=".13" stroke="#9cebbf" stroke-opacity=".3"/>
+      <text x="441" y="214" text-anchor="middle" fill="#a9efcd" font-size="11.5"># product</text>
+      <rect x="492" y="197" width="66" height="26" rx="13" fill="#ffffff" fill-opacity=".05"/>
+      <text x="525" y="214" text-anchor="middle" fill="#8ea89f" font-size="11.5"># ideas</text>
+      <text x="1040" y="214" text-anchor="end" fill="#719086" font-size="11.5">Edited 2 min ago</text>
+    </g>
+
+    <rect x="400" y="242" width="336" height="26" rx="9" fill="#eef8f3"/>
+    <rect x="400" y="280" width="226" height="26" rx="9" fill="#eef8f3"/>
+    <rect x="400" y="326" width="282" height="9" rx="4.5" fill="#93aca3" opacity=".55"/>
+    <rect x="400" y="345" width="236" height="9" rx="4.5" fill="#93aca3" opacity=".35"/>
+
+    <g>
+      <rect x="400" y="390" width="24" height="24" rx="8" fill="#9cebbf"/>
+      <path d="M406 402.5l4 4 8-8.5" fill="none" stroke="#08271e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="438" y="398" width="342" height="10" rx="5" fill="#d5e6de" opacity=".78"/>
+
+      <rect x="400" y="438" width="24" height="24" rx="8" fill="#9cebbf"/>
+      <path d="M406 450.5l4 4 8-8.5" fill="none" stroke="#08271e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="438" y="446" width="264" height="10" rx="5" fill="#d5e6de" opacity=".7"/>
+
+      <rect x="400" y="486" width="24" height="24" rx="8" fill="none" stroke="#6f8e83" stroke-width="2"/>
+      <rect x="438" y="494" width="304" height="10" rx="5" fill="#d5e6de" opacity=".55"/>
+    </g>
+
+    <rect x="400" y="548" width="350" height="76" rx="16" fill="#123b30" stroke="#2b725c" stroke-width="1.5"/>
+    <rect x="400" y="548" width="5" height="76" rx="2.5" fill="#c9f289"/>
+    <text x="424" y="576" fill="#c9f289" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">TODAY'S FOCUS</text>
+    <rect x="424" y="589" width="270" height="8" rx="4" fill="#a7c9bb" opacity=".55"/>
+    <rect x="424" y="604" width="188" height="8" rx="4" fill="#a7c9bb" opacity=".36"/>
+
+    <rect x="782" y="246" width="236" height="170" rx="18" fill="#ffffff" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".12" stroke-width="1.5"/>
+    <text x="804" y="280" fill="#d9efe5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Quick capture</text>
+    <circle cx="814" cy="308" r="4" fill="#ffd166"/>
+    <rect x="828" y="303" width="126" height="9" rx="4.5" fill="#a9c2b9" opacity=".5"/>
+    <circle cx="814" cy="334" r="4" fill="#7fe6bf"/>
+    <rect x="828" y="329" width="94" height="9" rx="4.5" fill="#a9c2b9" opacity=".42"/>
+    <circle cx="814" cy="360" r="4" fill="#ff9e8f"/>
+    <rect x="828" y="355" width="112" height="9" rx="4.5" fill="#a9c2b9" opacity=".42"/>
+    <rect x="804" y="382" width="120" height="8" rx="4" fill="#6f8f84" opacity=".4"/>
+
+    <rect x="762" y="438" width="256" height="174" rx="18" fill="#0f2a22" stroke="#ffffff" stroke-opacity=".1" stroke-width="1.5"/>
+    <text x="784" y="472" fill="#d9efe5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Weekly rhythm</text>
+    <circle cx="824" cy="548" r="40" fill="none" stroke="#ffffff" stroke-opacity=".1" stroke-width="11"/>
+    <circle cx="824" cy="548" r="40" fill="none" stroke="url(#accent)" stroke-width="11" stroke-linecap="round" stroke-dasharray="188 252" transform="rotate(-90 824 548)"/>
+    <text x="824" y="553" text-anchor="middle" fill="#eef8f3" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">75%</text>
+    <rect x="890" y="510" width="92" height="9" rx="4.5" fill="#d5e6de" opacity=".75"/>
+    <rect x="890" y="530" width="70" height="8" rx="4" fill="#7d9a90" opacity=".55"/>
+    <rect x="890" y="556" width="82" height="9" rx="4.5" fill="#d5e6de" opacity=".55"/>
+    <rect x="890" y="576" width="56" height="8" rx="4" fill="#7d9a90" opacity=".42"/>
+  </g>
+</svg>
